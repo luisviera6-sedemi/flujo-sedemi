@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.tekla.com/schemas/extension-manifest-v1.json",
+  "name": "Flujo-Sedemi",
+  "id": "flujo-sedemi",
+  "version": "1.0.0",
+  "description": "Panel de estados, responsables y fechas",
+  "author": "SEDEMI",
+  "icon": "leaf-256.png",
+  "main": "main.bundle.js",
+  "permissions": [
+    "read-models",
+    "read-documents",
+    "write-documents",
+    "read-users"
+  ],
+  "ui": {
+    "type": "panel",
+    "title": "Flujo-Sedemi"
+  }
+}

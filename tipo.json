@@ -1,0 +1,11 @@
+{
+  "id": "flujo-sedemi",
+  "name": "Flujo-Sedemi",
+  "description": "Gestión documental fácil y rápida",
+  "version": "1.0.0",
+  "author": "SEDEMI",
+  "homepage": "https://sedemi.github.io/flujo-sedemi",
+  "icon": "leaf-256.png",
+  "main": "main.bundle.js",
+  "manifest": "manifest.json"
+}
